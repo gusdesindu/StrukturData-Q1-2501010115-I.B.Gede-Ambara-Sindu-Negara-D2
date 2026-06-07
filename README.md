@@ -1,0 +1,1 @@
+# StrukturData-Q1-2501010115-I.B.Gede-Ambara-Sindu-Negara-D2
