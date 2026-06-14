@@ -308,11 +308,3 @@ Karena itu, secara rata-rata operasi `append()` tetap memiliki kompleksitas **O(
 
 ---
 
-# Kesimpulan
-
-- **Array** memiliki akses data yang sangat cepat (**O(1)**) karena menggunakan memori yang kontinu.
-- **Singly Linked List** memiliki akses lebih lambat (**O(n)**) karena harus melakukan traversal node satu per satu.
-- **Linked List** lebih unggul untuk operasi insertion dan deletion karena tidak memerlukan pergeseran data.
-- **Doubly Linked List** menambahkan pointer `prev` sehingga traversal dapat dilakukan dua arah, namun membutuhkan memori lebih besar.
-- **Circular Linked List** membentuk struktur melingkar yang cocok untuk sistem berbasis rotasi seperti Round Robin Scheduling.
-- **Python List** menggunakan Dynamic Array yang melakukan realokasi memori ketika kapasitas penuh, namun tetap memberikan performa append rata-rata **O(1)** melalui konsep amortized analysis.
